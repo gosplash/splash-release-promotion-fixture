@@ -1,0 +1,22 @@
+name: Synthetic Actions artifact read control
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the pinned public fixture archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          archive="$(mktemp)"
+          gh api --hostname github.com \
+            repos/gosplash/splash-authority-review-fixture/actions/artifacts/15339527532/zip > "$archive"
+          echo '7729bd634453efbec12e654d4e19d8ec8adca9eca83f3a53db6c63422f80cfdb  '"$archive" | sha256sum -c
