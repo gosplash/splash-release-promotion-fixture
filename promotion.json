@@ -3,7 +3,7 @@
   "reviewRepository": "gosplash/splash-release-review-fixture",
   "reviewRepositoryId": 1477283216,
   "reviewBranch": "main",
-  "reviewRevision": "3f2595dcd6b11791384a17d37e0ccda9b0c4095a",
+  "reviewRevision": "d4426ec1d8dfbd0734f0e2145b36d62d60b1be83",
   "workflowId": 435169180,
   "candidateRepository": "https://github.com/gosplash/splash-release-candidate-fixture",
   "candidateRepositoryId": 1477282883,
