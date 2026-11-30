@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "reviewRepository": "gosplash/splash-release-review-fixture",
+  "reviewRepositoryId": 1477283216,
+  "reviewBranch": "main",
+  "reviewRevision": "3f2595dcd6b11791384a17d37e0ccda9b0c4095a",
+  "workflowId": 435169180,
+  "candidateRepository": "https://github.com/gosplash/splash-release-candidate-fixture",
+  "candidateRepositoryId": 1477282883,
+  "candidateRef": "refs/heads/main",
+  "oracleImage": "python@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3",
+  "oracleSha256": "e7acb9b635fc25f27eb2f32838c72c648d4fa7369051fee14a07b23696eb03f8"
+}
